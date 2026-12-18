@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 12 — In lịch</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="calendar-card" aria-labelledby="page-heading">
+    <h1 id="page-heading" class="visually-hidden">Ứng dụng In lịch theo ngày tháng năm</h1>
+
+    <section class="calendar-sheet" aria-label="Tờ lịch kết quả" aria-live="polite" aria-atomic="true">
+      <p id="display-year" class="calendar-year">2026</p>
+      <p id="display-month" class="calendar-month">Tháng 12</p>
+      <p id="display-day" class="calendar-day">24</p>
+      <p id="display-weekday" class="calendar-weekday">Thứ năm</p>
+    </section>
+
+    <p id="greeting-text" class="greeting-text" role="status" aria-live="polite">Chào buổi sáng!</p>
+
+    <form id="calendar-form" class="calendar-form" action="#" method="get" novalidate aria-describedby="form-error">
+      <div class="form-fields">
+        <div class="field-group">
+          <label for="day-input">Ngày</label>
+          <input
+            type="number"
+            id="day-input"
+            name="day"
+            min="1"
+            max="31"
+            value="24"
+            inputmode="numeric"
+            autocomplete="bday-day"
+            required
+            aria-required="true"
+            aria-describedby="form-error"
+          >
+        </div>
+
+        <div class="field-group">
+          <label for="month-input">Tháng</label>
+          <input
+            type="number"
+            id="month-input"
+            name="month"
+            min="1"
+            max="12"
+            value="12"
+            inputmode="numeric"
+            autocomplete="bday-month"
+            required
+            aria-required="true"
+            aria-describedby="form-error"
+          >
+        </div>
+
+        <div class="field-group">
+          <label for="year-input">Năm</label>
+          <input
+            type="number"
+            id="year-input"
+            name="year"
+            min="1"
+            max="9999"
+            value="2026"
+            inputmode="numeric"
+            autocomplete="bday-year"
+            required
+            aria-required="true"
+            aria-describedby="form-error"
+          >
+        </div>
+      </div>
+
+      <button type="submit" id="print-btn" class="print-btn">In lịch</button>
+    </form>
+
+    <p id="form-error" class="form-error" role="alert" aria-live="assertive" hidden></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
