@@ -1,0 +1,201 @@
+:root {
+  --color-page-bg: #e2e8f0;
+  --color-shell-bg: #111827;
+  --color-shell-border: #1f2937;
+  --color-screen-bg: #022c22;
+  --color-screen-text: #4ade80;
+  --color-screen-subtext: rgba(74, 222, 128, 0.8);
+  --color-key-num-bg: #25313f;
+  --color-key-num-hover: #304052;
+  --color-key-num-text: #e5e7eb;
+  --color-key-op-bg: #0d6efd;
+  --color-key-op-hover: #0b5ed7;
+  --color-key-clear-bg: #dc2626;
+  --color-key-clear-hover: #b91c1c;
+  --color-key-eq-bg: #16a34a;
+  --color-key-eq-hover: #15803d;
+  --color-key-accent-text: #ffffff;
+  --color-focus-ring: #60a5fa;
+  --shadow-shell: 0 22px 48px rgba(15, 23, 42, 0.35);
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-mono: "Consolas", "Courier New", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #030712;
+    --color-shell-border: #334155;
+    --shadow-shell: 0 24px 56px rgba(0, 0, 0, 0.7);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: var(--font-sans);
+  background-color: var(--color-page-bg);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.calculator-shell {
+  width: 100%;
+  max-width: 410px;
+  padding: 24px;
+  background-color: var(--color-shell-bg);
+  border: 1px solid var(--color-shell-border);
+  border-radius: 16px;
+  box-shadow: var(--shadow-shell);
+}
+
+.calc-screen {
+  min-height: 122px;
+  margin-bottom: 22px;
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6px;
+  font-family: var(--font-mono);
+  background-color: var(--color-screen-bg);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.expression-line {
+  width: 100%;
+  min-height: 1.5rem;
+  font-size: 1.2rem;
+  text-align: right;
+  color: var(--color-screen-subtext);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.result-line {
+  width: 100%;
+  font-size: 2.85rem;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: right;
+  color: var(--color-screen-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.calc-keypad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.calc-key {
+  min-height: 64px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 1.45rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.16s ease, transform 0.08s ease;
+}
+
+.calc-key:active {
+  transform: scale(0.96);
+}
+
+.calc-key:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.key-number {
+  color: var(--color-key-num-text);
+  background-color: var(--color-key-num-bg);
+}
+
+.key-number:hover {
+  background-color: var(--color-key-num-hover);
+}
+
+.key-operator {
+  color: var(--color-key-accent-text);
+  background-color: var(--color-key-op-bg);
+}
+
+.key-operator:hover {
+  background-color: var(--color-key-op-hover);
+}
+
+.key-clear {
+  color: var(--color-key-accent-text);
+  background-color: var(--color-key-clear-bg);
+}
+
+.key-clear:hover {
+  background-color: var(--color-key-clear-hover);
+}
+
+.key-equals {
+  color: var(--color-key-accent-text);
+  background-color: var(--color-key-eq-bg);
+}
+
+.key-equals:hover {
+  background-color: var(--color-key-eq-hover);
+}
+
+.key-zero {
+  grid-column: span 2;
+}
+
+@media (max-width: 420px) {
+  .calculator-shell {
+    padding: 18px;
+  }
+
+  .calc-screen {
+    min-height: 104px;
+    padding: 14px 16px;
+  }
+
+  .result-line {
+    font-size: 2.25rem;
+  }
+
+  .calc-keypad {
+    gap: 10px;
+  }
+
+  .calc-key {
+    min-height: 56px;
+    font-size: 1.25rem;
+    border-radius: 12px;
+  }
+}
