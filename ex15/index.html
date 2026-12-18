@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 15 — Máy tính đơn giản (JavaScript)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="calculator-shell" aria-labelledby="calc-heading">
+    <h1 id="calc-heading" class="visually-hidden">Máy tính bỏ túi đơn giản bằng JavaScript</h1>
+
+    <section class="calc-screen" aria-label="Màn hình hiển thị phép tính và kết quả">
+      <output id="expression-display" class="expression-line" aria-label="Phép tính"></output>
+      <output id="result-display" class="result-line" aria-live="polite" aria-atomic="true">0</output>
+    </section>
+
+    <section class="calc-keypad" role="group" aria-label="Bàn phím máy tính">
+      <button type="button" class="calc-key key-clear" data-action="clear" aria-label="Xoá toàn bộ">C</button>
+      <button type="button" class="calc-key key-operator" data-action="paren" aria-label="Dấu ngoặc đơn">( )</button>
+      <button type="button" class="calc-key key-operator" data-action="percent" aria-label="Phần trăm">%</button>
+      <button type="button" class="calc-key key-operator" data-action="operator" data-value="/" aria-label="Chia">÷</button>
+
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="7">7</button>
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="8">8</button>
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="9">9</button>
+      <button type="button" class="calc-key key-operator" data-action="operator" data-value="*" aria-label="Nhân">×</button>
+
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="4">4</button>
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="5">5</button>
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="6">6</button>
+      <button type="button" class="calc-key key-operator" data-action="operator" data-value="-" aria-label="Trừ">−</button>
+
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="1">1</button>
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="2">2</button>
+      <button type="button" class="calc-key key-number" data-action="digit" data-value="3">3</button>
+      <button type="button" class="calc-key key-operator" data-action="operator" data-value="+" aria-label="Cộng">+</button>
+
+      <button type="button" class="calc-key key-number key-zero" data-action="digit" data-value="0">0</button>
+      <button type="button" class="calc-key key-number" data-action="decimal" aria-label="Dấu thập phân">.</button>
+      <button type="button" class="calc-key key-equals" data-action="equals" aria-label="Tính kết quả">=</button>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
