@@ -42,7 +42,7 @@ Mỗi bài thực hành được đặt độc lập trong một thư mục `exX
 CSE122-2551271154/
 ├── README.md
 ├── ex01/ ... ex11/          # Chương 1 — HTML5 Cơ bản
-└── ex12/                    # Chương 2 — JavaScript
+└── ex12/ ... ex15/          # Chương 2 — JavaScript
     ├── index.html           # Trang chính của bài thực hành
     ├── css/
     │   └── style.css        # Định dạng giao diện, biến CSS & responsive
@@ -72,6 +72,9 @@ CSE122-2551271154/
 | Thư mục | Tên bài thực hành | Kỹ năng trọng tâm | Mã nguồn |
 | :--- | :--- | :--- | :--- |
 | `ex12` | Bài 12 — In lịch | Form nhập liệu, `addEventListener`, `Date` (`getDay`, `getMonth`, `getHours`), kiểm tra ngày hợp lệ | [Xem bài](./ex12/index.html) |
+| `ex13` | Bài 13 — Đồng hồ số | `Date`, `setInterval`, tách chữ số ghép ảnh LED động `hh:mm:ss`, lời chào theo buổi | [Xem bài](./ex13/index.html) |
+| `ex14` | Bài 14 — Trang 6 kỳ quan thiên nhiên Việt Nam | CSS Grid đa cột, `:nth-child(even)`, thẻ ngữ nghĩa, hộp thoại `<dialog>` xem chi tiết | [Xem bài](./ex14/index.html) |
+| `ex15` | Bài 15 — Máy tính đơn giản (JavaScript) | Bàn phím lưới 4×5, bộ phân tích biểu thức an toàn (`+ − × ÷ % ()`), hỗ trợ bàn phím vật lý | [Xem bài](./ex15/index.html) |
 
 ---
 
