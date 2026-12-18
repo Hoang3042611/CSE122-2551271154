@@ -1,0 +1,138 @@
+:root {
+  --color-page-bg: #f1f3f5;
+  --color-clock-bg: #000000;
+  --color-clock-border: #1f2937;
+  --color-greeting-bg: #ffffff;
+  --color-greeting-text: #c62828;
+  --color-text-primary: #111827;
+  --shadow-clock: 0 12px 28px rgba(0, 0, 0, 0.22);
+  --shadow-greeting: 0 8px 24px rgba(15, 23, 42, 0.06);
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", Times, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-clock-bg: #000000;
+    --color-clock-border: #334155;
+    --color-greeting-bg: #1e293b;
+    --color-greeting-text: #f87171;
+    --color-text-primary: #f1f5f9;
+    --shadow-clock: 0 14px 32px rgba(0, 0, 0, 0.55);
+    --shadow-greeting: 0 10px 26px rgba(0, 0, 0, 0.35);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  font-family: var(--font-sans);
+  color: var(--color-text-primary);
+  background-color: var(--color-page-bg);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.clock-wrapper {
+  width: 100%;
+  max-width: 580px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+}
+
+.clock-panel {
+  width: 100%;
+  padding: 40px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-clock-bg);
+  border: 1px solid var(--color-clock-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-clock);
+}
+
+.clock-digits {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.digit-img,
+.colon-img {
+  height: 52px;
+  width: auto;
+  display: block;
+  image-rendering: pixelated;
+  user-select: none;
+}
+
+.greeting-card {
+  width: 88%;
+  padding: 22px 24px;
+  text-align: center;
+  background-color: var(--color-greeting-bg);
+  border-radius: 18px;
+  box-shadow: var(--shadow-greeting);
+}
+
+.greeting-message {
+  font-family: var(--font-serif);
+  font-size: 2.85rem;
+  line-height: 1.2;
+  color: var(--color-greeting-text);
+}
+
+@media (max-width: 480px) {
+  .clock-wrapper {
+    gap: 24px;
+  }
+
+  .clock-panel {
+    padding: 28px 16px;
+    border-radius: 16px;
+  }
+
+  .clock-digits {
+    gap: 6px;
+  }
+
+  .digit-img,
+  .colon-img {
+    height: 38px;
+  }
+
+  .greeting-card {
+    width: 100%;
+    padding: 18px 16px;
+  }
+
+  .greeting-message {
+    font-size: 2rem;
+  }
+}
