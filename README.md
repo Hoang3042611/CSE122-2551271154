@@ -41,13 +41,14 @@ Mỗi bài thực hành được đặt độc lập trong một thư mục `exX
 ```text
 CSE122-2551271154/
 ├── README.md
-└── ex01/ ... ex11/          # Chương 1 — HTML5 Cơ bản
+├── ex01/ ... ex11/          # Chương 1 — HTML5 Cơ bản
+└── ex12/                    # Chương 2 — JavaScript
     ├── index.html           # Trang chính của bài thực hành
     ├── css/
     │   └── style.css        # Định dạng giao diện, biến CSS & responsive
     ├── js/
-    │   └── script.js        # Logic xử lý sự kiện & DOM bằng ES6+ (nếu có)
-    └── images/              # Tài nguyên hình ảnh của bài (nếu có)
+    │   └── script.js        # Logic xử lý sự kiện & DOM bằng ES6+
+    └── images/              # Tài nguyên hình ảnh của bài (tên tiếng Anh)
 ```
 
 ### Danh sách bài thực hành
@@ -66,6 +67,11 @@ CSE122-2551271154/
 | `ex09` | Bài 9 — Trang hồ sơ cá nhân (CV) | [Xem bài](./ex09/index.html) |
 | `ex10` | Bài 10 — Trang liên hệ (Biểu mẫu HTML) | [Xem bài](./ex10/index.html) |
 | `ex11` | Bài 11 — Thư viện ảnh (`figure` / `figcaption`) | [Xem bài](./ex11/index.html) |
+
+#### Chương 2 — JavaScript
+| Thư mục | Tên bài thực hành | Kỹ năng trọng tâm | Mã nguồn |
+| :--- | :--- | :--- | :--- |
+| `ex12` | Bài 12 — In lịch | Form nhập liệu, `addEventListener`, `Date` (`getDay`, `getMonth`, `getHours`), kiểm tra ngày hợp lệ | [Xem bài](./ex12/index.html) |
 
 ---
 
