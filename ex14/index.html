@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 14 — 6 kỳ quan thiên nhiên Việt Nam</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="page-banner">
+    <h1>6 kỳ quan thiên nhiên Việt Nam</h1>
+  </header>
+
+  <main class="page-container">
+    <p class="intro-lead">
+      Việt Nam sở hữu nhiều kỳ quan thiên nhiên được thế giới công nhận — từ vịnh biển, hang động đến núi cao và miền sông nước.
+    </p>
+
+    <section class="wonders-grid" aria-label="Danh sách 6 kỳ quan thiên nhiên Việt Nam">
+      <article class="wonder-card" tabindex="0" data-region="Quảng Ninh">
+        <figure class="wonder-media">
+          <img src="images/01-ha-long-bay.jpg" alt="Khung cảnh bờ biển và đảo đá vôi tại Vịnh Hạ Long" loading="lazy">
+        </figure>
+        <div class="wonder-body">
+          <h2 class="wonder-title">1. Vịnh Hạ Long</h2>
+          <p class="wonder-desc">Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.</p>
+        </div>
+      </article>
+
+      <article class="wonder-card" tabindex="0" data-region="Quảng Bình">
+        <figure class="wonder-media">
+          <img src="images/02-son-doong-cave.jpg" alt="Hố sụt ngập ánh sáng và thảm thực vật bên trong Hang Sơn Đoòng" loading="lazy">
+        </figure>
+        <div class="wonder-body">
+          <h2 class="wonder-title">2. Hang Sơn Đoòng</h2>
+          <p class="wonder-desc">Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.</p>
+        </div>
+      </article>
+
+      <article class="wonder-card" tabindex="0" data-region="Cao Bằng">
+        <figure class="wonder-media">
+          <img src="images/03-ban-gioc-waterfall.jpg" alt="Dòng thác nhiều tầng hùng vĩ tại Thác Bản Giốc, Cao Bằng" loading="lazy">
+        </figure>
+        <div class="wonder-body">
+          <h2 class="wonder-title">3. Thác Bản Giốc</h2>
+          <p class="wonder-desc">Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.</p>
+        </div>
+      </article>
+
+      <article class="wonder-card" tabindex="0" data-region="Lào Cai">
+        <figure class="wonder-media">
+          <img src="images/04-fansipan.jpg" alt="Biển mây nhìn từ đỉnh núi cao Fansipan, Lào Cai" loading="lazy">
+        </figure>
+        <div class="wonder-body">
+          <h2 class="wonder-title">4. Fansipan</h2>
+          <p class="wonder-desc">“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.</p>
+        </div>
+      </article>
+
+      <article class="wonder-card" tabindex="0" data-region="Miền Tây Nam Bộ">
+        <figure class="wonder-media">
+          <img src="images/05-mekong-delta.jpg" alt="Thuyền ghe trao đổi nông sản trên chợ nổi Đồng bằng sông Cửu Long" loading="lazy">
+        </figure>
+        <div class="wonder-body">
+          <h2 class="wonder-title">5. Đồng bằng sông Cửu Long</h2>
+          <p class="wonder-desc">Vựa lúa, miệt vườn sông nước trù phú miền Nam.</p>
+        </div>
+      </article>
+
+      <article class="wonder-card" tabindex="0" data-region="Quảng Bình">
+        <figure class="wonder-media">
+          <img src="images/06-phong-nha-cave.jpg" alt="Nhũ đá lung linh bên trong Động Phong Nha" loading="lazy">
+        </figure>
+        <div class="wonder-body">
+          <h2 class="wonder-title">6. Động Phong Nha</h2>
+          <p class="wonder-desc">Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.</p>
+        </div>
+      </article>
+    </section>
+
+    <p id="selection-status" class="visually-hidden" role="status" aria-live="polite"></p>
+  </main>
+
+  <dialog id="wonder-modal" class="wonder-modal" aria-labelledby="modal-heading" aria-describedby="modal-description">
+    <div class="modal-inner">
+      <img id="modal-image" class="modal-image" src="images/01-ha-long-bay.jpg" alt="">
+      <div class="modal-content">
+        <span id="modal-region" class="modal-badge"></span>
+        <h2 id="modal-heading" class="modal-heading"></h2>
+        <p id="modal-description" class="modal-description"></p>
+        <button type="button" id="modal-close-btn" class="modal-close-btn">Đóng xem chi tiết</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
