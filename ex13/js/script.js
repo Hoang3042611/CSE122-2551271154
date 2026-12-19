@@ -1,3 +1,4 @@
+const clockPanel = document.getElementById("clock-panel");
 const hourTensImg = document.getElementById("hour-tens");
 const hourOnesImg = document.getElementById("hour-ones");
 const minuteTensImg = document.getElementById("minute-tens");
@@ -50,6 +51,7 @@ const updateClock = () => {
   const formattedTime = `${formatTwoDigits(hours)}:${formatTwoDigits(minutes)}:${formatTwoDigits(seconds)}`;
   accessibleTime.setAttribute("datetime", formattedTime);
   accessibleTime.textContent = `Thời gian hiện tại: ${formattedTime}`;
+  clockPanel.setAttribute("aria-label", `Đồng hồ thời gian thực: ${formattedTime}`);
 
   const nextGreeting = getGreetingByHour(hours);
   if (greetingMessage.textContent !== nextGreeting) {
@@ -59,3 +61,9 @@ const updateClock = () => {
 
 updateClock();
 setInterval(updateClock, 1000);
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) {
+    updateClock();
+  }
+});
