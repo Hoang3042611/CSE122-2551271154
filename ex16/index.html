@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 16 — Danh sách việc cần làm (JavaScript)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <article class="ung-dung todo-app" aria-labelledby="app-title">
+      <header class="app-header">
+        <h1 id="app-title">Danh sách việc cần làm</h1>
+        <p id="app-subtitle">Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+      </header>
+
+      <div class="app-body">
+        <form id="todo-form" class="thanh-nhap" action="#" novalidate aria-describedby="input-error">
+          <label for="todo-input" class="visually-hidden">Nhập tên công việc mới</label>
+          <input
+            type="text"
+            id="todo-input"
+            name="task"
+            placeholder="Hoàn thành bài tập Lập trình Web"
+            autocomplete="off"
+            required
+            aria-required="true"
+            aria-describedby="input-error"
+          >
+          <button type="submit" id="add-btn" class="nut-them">Thêm</button>
+        </form>
+
+        <p id="input-error" class="input-error" role="alert" aria-live="assertive" hidden></p>
+
+        <ul id="todo-list" class="danh-sach" aria-label="Danh sách các việc cần làm"></ul>
+
+        <footer class="chan-trang">
+          <p id="remaining-count" role="status" aria-live="polite" aria-atomic="true">Còn 2 việc chưa hoàn thành</p>
+        </footer>
+      </div>
+    </article>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
