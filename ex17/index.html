@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 17 — Kiểm tra biểu mẫu bằng JavaScript</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="page-shell">
+    <form id="register-form" class="the-dk" action="#" method="post" novalidate aria-labelledby="form-heading">
+      <header class="form-header">
+        <h1 id="form-heading">Đăng ký tài khoản</h1>
+        <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <div class="field-group">
+        <label for="fullname">Họ và tên</label>
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="Nguyễn Văn An"
+          autocomplete="name"
+          required
+          aria-required="true"
+          aria-describedby="fullname-feedback"
+        >
+        <div id="fullname-feedback" class="tb" aria-live="polite"></div>
+      </div>
+
+      <div class="field-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="an.nv@tlu.edu.vn"
+          autocomplete="email"
+          inputmode="email"
+          required
+          aria-required="true"
+          aria-describedby="email-feedback"
+        >
+        <div id="email-feedback" class="tb" aria-live="polite"></div>
+      </div>
+
+      <div class="field-group">
+        <label for="password">Mật khẩu</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Tối thiểu 6 ký tự"
+          autocomplete="new-password"
+          required
+          aria-required="true"
+          aria-describedby="password-feedback"
+        >
+        <div id="password-feedback" class="tb" aria-live="polite"></div>
+      </div>
+
+      <div class="field-group">
+        <label for="confirm-password">Xác nhận mật khẩu</label>
+        <input
+          type="password"
+          id="confirm-password"
+          name="confirmPassword"
+          placeholder="Nhập lại mật khẩu"
+          autocomplete="new-password"
+          required
+          aria-required="true"
+          aria-describedby="confirm-feedback"
+        >
+        <div id="confirm-feedback" class="tb" aria-live="polite"></div>
+      </div>
+
+      <button type="submit" id="submit-btn">Đăng ký</button>
+
+      <p id="submit-status" class="submit-status" role="status" aria-live="polite" hidden></p>
+    </form>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
