@@ -1,0 +1,19 @@
+{
+  "name": "cse122-2551271154",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bai tap thuc hanh hoc phan Lap trinh Web (CSE122) - CSE.TLU",
+  "author": "PHAM HUY HOANG <phamhuyhoang407@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hoang3042611/CSE122-2551271154.git"
+  },
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "ex12": "npx --yes serve ex12 -l 3012",
+    "ex13": "npx --yes serve ex13 -l 3013",
+    "ex14": "npx --yes serve ex14 -l 3014",
+    "ex15": "npx --yes serve ex15 -l 3015"
+  }
+}
