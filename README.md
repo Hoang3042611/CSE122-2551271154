@@ -94,9 +94,9 @@ CSE122-2551271154/
 ## 6. Ảnh minh hoạ & Demo tiêu biểu
 
 ### Chương 2 — JavaScript
-| Bài 13 — Đồng hồ số LED (`ex13`) |
-| :---: |
-| ![Demo Bài 13 Đồng hồ số LED](./ex13/images/preview.svg) |
+| Bài 13 — Đồng hồ số LED (`ex13`) | Bài 14 — 6 kỳ quan thiên nhiên VN (`ex14`) |
+| :---: | :---: |
+| ![Demo Bài 13 Đồng hồ số LED](./ex13/images/preview.svg) | ![Demo Bài 14 6 kỳ quan thiên nhiên Việt Nam](./ex14/images/preview.svg) |
 
 ### Chương 1 — HTML5 Cơ bản
 | Vịnh Hạ Long (`ex03`, `ex11`) | Đà Nẵng (`ex04`) | Hang Sơn Đoòng (`ex11`) |
