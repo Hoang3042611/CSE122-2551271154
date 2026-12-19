@@ -204,16 +204,22 @@ const renderTypingState = () => {
   }
 
   const formattedExpr = formatExpressionForDisplay(expression);
-  const trailingNumber = getTrailingNumberToken(expression);
-  const hasAnyOperatorOrParen = /[+\-*/%()]/.test(expression.slice(expression.startsWith("-") ? 1 : 0));
+  const candidateExpr = isOperator(expression.slice(-1))
+    ? expression.slice(0, -1)
+    : expression;
 
-  if (!hasAnyOperatorOrParen) {
-    updateScreen("", formattedExpr);
-    return;
+  try {
+    if (candidateExpr && candidateExpr !== "-" && !candidateExpr.endsWith("(-")) {
+      const liveValue = evaluateMathExpression(candidateExpr);
+      updateScreen(formattedExpr, formatNumericResult(liveValue));
+      return;
+    }
+  } catch {
+    // Fall back to current operand while expression is still incomplete
   }
 
-  const activeBottom = trailingNumber || lastResult || "0";
-  updateScreen(formattedExpr, activeBottom);
+  const trailingNumber = getTrailingNumberToken(expression);
+  updateScreen(formattedExpr, trailingNumber || lastResult || "0");
 };
 
 const resetIfError = () => {
