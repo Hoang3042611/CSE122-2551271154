@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Demo giao diện Bài 16 Danh sách việc cần làm">
+  <rect width="600" height="360" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+  <rect width="600" height="78" rx="12" fill="#6d28d9"/>
+  <rect y="60" width="600" height="18" fill="#6d28d9"/>
+  <text x="24" y="36" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Danh sách việc cần làm</text>
+  <text x="24" y="58" fill="#ede9fe" font-family="Segoe UI, Arial, sans-serif" font-size="13">Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</text>
+
+  <rect x="24" y="98" width="466" height="42" rx="10" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="38" y="124" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="14">Hoàn thành bài tập Lập trình Web</text>
+  <rect x="502" y="98" width="74" height="42" rx="10" fill="#6d28d9"/>
+  <text x="539" y="124" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">Thêm</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14">
+    <rect x="28" y="164" width="20" height="20" rx="5" fill="#6d28d9"/>
+    <text x="38" y="179" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">✓</text>
+    <text x="60" y="179" fill="#9ca3af" text-decoration="line-through">Đọc chương HTML5 cơ bản</text>
+    <rect x="524" y="160" width="48" height="28" rx="6" fill="#fde2e2"/>
+    <text x="548" y="179" fill="#b91c1c" font-size="12" font-weight="600" text-anchor="middle">Xoá</text>
+    <line x1="24" y1="198" x2="576" y2="198" stroke="#ede9fe" stroke-dasharray="4 4"/>
+
+    <rect x="28" y="214" width="20" height="20" rx="5" fill="#ffffff" stroke="#a78bfa" stroke-width="2"/>
+    <text x="60" y="229" fill="#111827">Làm bài tập CSS Grid</text>
+    <rect x="524" y="210" width="48" height="28" rx="6" fill="#fde2e2"/>
+    <text x="548" y="229" fill="#b91c1c" font-size="12" font-weight="600" text-anchor="middle">Xoá</text>
+    <line x1="24" y1="248" x2="576" y2="248" stroke="#ede9fe" stroke-dasharray="4 4"/>
+
+    <rect x="28" y="264" width="20" height="20" rx="5" fill="#ffffff" stroke="#a78bfa" stroke-width="2"/>
+    <text x="60" y="279" fill="#111827">Quay video OBS nộp bài</text>
+    <rect x="524" y="260" width="48" height="28" rx="6" fill="#fde2e2"/>
+    <text x="548" y="279" fill="#b91c1c" font-size="12" font-weight="600" text-anchor="middle">Xoá</text>
+    <line x1="24" y1="298" x2="576" y2="298" stroke="#ede9fe" stroke-dasharray="4 4"/>
+  </g>
+
+  <text x="24" y="330" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13">Còn 2 việc chưa hoàn thành</text>
+</svg>

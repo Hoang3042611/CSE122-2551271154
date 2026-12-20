@@ -1,3 +1,5 @@
+const STORAGE_KEY = "cse122_ex16_todos";
+
 const DEFAULT_TODOS = [
   { id: 1, title: "Đọc chương HTML5 cơ bản", done: true },
   { id: 2, title: "Làm bài tập CSS Grid", done: false },
@@ -10,8 +12,32 @@ const todoList = document.getElementById("todo-list");
 const remainingCount = document.getElementById("remaining-count");
 const inputError = document.getElementById("input-error");
 
-let todos = DEFAULT_TODOS.map((item) => ({ ...item }));
-let nextId = 4;
+const loadTodos = () => {
+  try {
+    const raw = window.localStorage.getItem(STORAGE_KEY);
+    if (!raw) {
+      return DEFAULT_TODOS.map((item) => ({ ...item }));
+    }
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) {
+      return parsed;
+    }
+  } catch {
+    // Fallback to default tasks when storage is unavailable
+  }
+  return DEFAULT_TODOS.map((item) => ({ ...item }));
+};
+
+const saveTodos = (items) => {
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+  } catch {
+    // Ignore storage quota or sandbox restrictions
+  }
+};
+
+let todos = loadTodos();
+let nextId = todos.reduce((maxId, item) => Math.max(maxId, Number(item.id) || 0), 0) + 1;
 
 const showError = (message) => {
   inputError.textContent = message;
@@ -30,16 +56,21 @@ const updateCounter = () => {
   remainingCount.textContent = `Còn ${pendingCount} việc chưa hoàn thành`;
 };
 
+const syncAndRender = () => {
+  saveTodos(todos);
+  renderTodos();
+};
+
 const toggleTodo = (id) => {
   todos = todos.map((item) =>
     item.id === id ? { ...item, done: !item.done } : item
   );
-  renderTodos();
+  syncAndRender();
 };
 
 const deleteTodo = (id) => {
   todos = todos.filter((item) => item.id !== id);
-  renderTodos();
+  syncAndRender();
 };
 
 const createTodoItemElement = (item) => {
@@ -110,12 +141,19 @@ todoForm.addEventListener("submit", (event) => {
   todos.push({ id: nextId, title, done: false });
   nextId += 1;
   todoInput.value = "";
-  renderTodos();
+  syncAndRender();
   todoInput.focus();
 });
 
 todoInput.addEventListener("input", () => {
   if (!inputError.hidden) {
+    clearError();
+  }
+});
+
+todoInput.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    todoInput.value = "";
     clearError();
   }
 });
