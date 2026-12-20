@@ -88,6 +88,32 @@ body {
   background-color: var(--color-card-bg);
   border: 1.5px solid var(--color-input-border);
   border-radius: 8px;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.field-group input.loi {
+  border: 2px solid var(--color-error);
+  background-color: var(--color-error-bg);
+}
+
+.field-group input.ok {
+  border: 2px solid var(--color-valid);
+  background-color: var(--color-card-bg);
+}
+
+.tb {
+  min-height: 20px;
+  margin-top: 5px;
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.tb.loi {
+  color: var(--color-error);
+}
+
+.tb.ok {
+  color: var(--color-valid);
 }
 
 .the-dk button[type="submit"] {
@@ -102,4 +128,42 @@ body {
   border: none;
   border-radius: 8px;
   cursor: pointer;
+  transition: background-color 0.18s ease;
+}
+
+.the-dk button[type="submit"]:hover {
+  background-color: var(--color-brand-hover);
+}
+
+.field-group input:focus-visible,
+.the-dk button[type="submit"]:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-focus-ring);
+}
+
+.submit-status {
+  margin-top: 14px;
+  padding: 10px 14px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--color-valid);
+  background-color: var(--color-valid-bg);
+  border: 1px solid var(--color-valid);
+  border-radius: 8px;
+}
+
+@media (max-width: 520px) {
+  .the-dk {
+    padding: 22px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
 }
