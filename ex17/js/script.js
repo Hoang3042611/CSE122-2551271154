@@ -3,11 +3,18 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const registerForm = document.getElementById("register-form");
 const fullnameInput = document.getElementById("fullname");
 const emailInput = document.getElementById("email");
+const passwordInput = document.getElementById("password");
+const confirmInput = document.getElementById("confirm-password");
+const submitStatus = document.getElementById("submit-status");
 
 const feedbackMap = {
   fullname: document.getElementById("fullname-feedback"),
-  email: document.getElementById("email-feedback")
+  email: document.getElementById("email-feedback"),
+  password: document.getElementById("password-feedback"),
+  "confirm-password": document.getElementById("confirm-feedback")
 };
+
+const touchedFields = new Set();
 
 const setFieldState = (input, isValid, message) => {
   const feedback = feedbackMap[input.id];
@@ -53,11 +60,68 @@ const validateEmail = () => {
   return true;
 };
 
-fullnameInput.addEventListener("input", validateFullname);
-emailInput.addEventListener("input", validateEmail);
+const validatePassword = () => {
+  const value = passwordInput.value;
+  if (value.length < 6) {
+    setFieldState(passwordInput, false, "Mật khẩu phải có ít nhất 6 ký tự");
+    return false;
+  }
+  setFieldState(passwordInput, true, "");
+  return true;
+};
+
+const validateConfirmPassword = () => {
+  const value = confirmInput.value;
+  if (!value) {
+    setFieldState(confirmInput, false, "Vui lòng xác nhận mật khẩu");
+    return false;
+  }
+  if (value !== passwordInput.value) {
+    setFieldState(confirmInput, false, "Mật khẩu xác nhận không khớp");
+    return false;
+  }
+  setFieldState(confirmInput, true, "");
+  return true;
+};
+
+const validators = {
+  fullname: validateFullname,
+  email: validateEmail,
+  password: validatePassword,
+  "confirm-password": validateConfirmPassword
+};
+
+[fullnameInput, emailInput, passwordInput, confirmInput].forEach((input) => {
+  input.addEventListener("input", () => {
+    touchedFields.add(input.id);
+    submitStatus.hidden = true;
+    validators[input.id]();
+
+    if (input.id === "password" && touchedFields.has("confirm-password")) {
+      validateConfirmPassword();
+    }
+  });
+});
 
 registerForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  validateFullname();
-  validateEmail();
+  ["fullname", "email", "password", "confirm-password"].forEach((id) => touchedFields.add(id));
+
+  const results = [
+    validateFullname(),
+    validateEmail(),
+    validatePassword(),
+    validateConfirmPassword()
+  ];
+
+  if (results.every(Boolean)) {
+    submitStatus.textContent = "✓ Đăng ký tài khoản thành công! Dữ liệu hợp lệ.";
+    submitStatus.hidden = false;
+  } else {
+    submitStatus.hidden = true;
+    const firstInvalid = registerForm.querySelector("input.loi");
+    if (firstInvalid) {
+      firstInvalid.focus();
+    }
+  }
 });
