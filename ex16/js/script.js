@@ -4,14 +4,42 @@ const DEFAULT_TODOS = [
   { id: 3, title: "Quay video OBS nộp bài", done: false }
 ];
 
+const todoForm = document.getElementById("todo-form");
+const todoInput = document.getElementById("todo-input");
 const todoList = document.getElementById("todo-list");
 const remainingCount = document.getElementById("remaining-count");
+const inputError = document.getElementById("input-error");
 
 let todos = DEFAULT_TODOS.map((item) => ({ ...item }));
+let nextId = 4;
+
+const showError = (message) => {
+  inputError.textContent = message;
+  inputError.hidden = false;
+  todoInput.setAttribute("aria-invalid", "true");
+};
+
+const clearError = () => {
+  inputError.textContent = "";
+  inputError.hidden = true;
+  todoInput.removeAttribute("aria-invalid");
+};
 
 const updateCounter = () => {
   const pendingCount = todos.filter((item) => !item.done).length;
   remainingCount.textContent = `Còn ${pendingCount} việc chưa hoàn thành`;
+};
+
+const toggleTodo = (id) => {
+  todos = todos.map((item) =>
+    item.id === id ? { ...item, done: !item.done } : item
+  );
+  renderTodos();
+};
+
+const deleteTodo = (id) => {
+  todos = todos.filter((item) => item.id !== id);
+  renderTodos();
 };
 
 const createTodoItemElement = (item) => {
@@ -47,6 +75,18 @@ const createTodoItemElement = (item) => {
   deleteBtn.textContent = "Xoá";
   deleteBtn.setAttribute("aria-label", `Xoá công việc: ${item.title}`);
 
+  li.addEventListener("click", (event) => {
+    if (event.target.closest(".nut-xoa")) {
+      return;
+    }
+    toggleTodo(item.id);
+  });
+
+  deleteBtn.addEventListener("click", (event) => {
+    event.stopPropagation();
+    deleteTodo(item.id);
+  });
+
   li.append(toggleBtn, deleteBtn);
   return li;
 };
@@ -55,5 +95,29 @@ const renderTodos = () => {
   todoList.replaceChildren(...todos.map(createTodoItemElement));
   updateCounter();
 };
+
+todoForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const title = todoInput.value.trim();
+
+  if (!title) {
+    showError("Vui lòng nhập tên công việc trước khi thêm.");
+    todoInput.focus();
+    return;
+  }
+
+  clearError();
+  todos.push({ id: nextId, title, done: false });
+  nextId += 1;
+  todoInput.value = "";
+  renderTodos();
+  todoInput.focus();
+});
+
+todoInput.addEventListener("input", () => {
+  if (!inputError.hidden) {
+    clearError();
+  }
+});
 
 renderTodos();
