@@ -99,3 +99,31 @@ body {
   outline: 3px solid var(--color-focus);
   outline-offset: 2px;
 }
+
+@media (max-width: 820px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img,
+  .lop-phu {
+    transition: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page-bg: #0f172a;
+    --color-heading: #f1f5f9;
+    --color-subtitle: #94a3b8;
+    --color-focus: #60a5fa;
+  }
+}
