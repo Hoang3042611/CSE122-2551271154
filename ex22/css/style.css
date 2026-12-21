@@ -1,0 +1,122 @@
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+  --gat-nen: #cbd5e1;
+  --gat-tron: #ffffff;
+  --chu-phu: #64748b;
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+  --gat-nen: #3b82f6;
+  --chu-phu: #94a3b8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  color: var(--chu);
+  background-color: var(--nen);
+  transition: background-color 0.32s ease, color 0.32s ease;
+}
+
+.theme-wrapper {
+  width: 100%;
+  max-width: 720px;
+}
+
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.thanh-dau h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--chu);
+}
+
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  padding: 4px;
+  background-color: var(--gat-nen);
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nut-gat {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background-color: var(--gat-tron);
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+body.toi .nut-gat {
+  transform: translateX(32px);
+}
+
+.cong-gat:focus-visible {
+  outline: 2px solid var(--nhan);
+  outline-offset: 3px;
+}
+
+.danh-sach-the {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.the-thong-tin {
+  padding: 18px 20px;
+  background-color: var(--the);
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  transition: background-color 0.32s ease, border-color 0.32s ease;
+}
+
+.the-thong-tin h2 {
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+  color: var(--nhan);
+  transition: color 0.32s ease;
+}
+
+.the-thong-tin p {
+  font-size: 0.94rem;
+}
+
+.trang-thai {
+  margin-top: 18px;
+  font-size: 0.88rem;
+  color: var(--chu-phu);
+}
