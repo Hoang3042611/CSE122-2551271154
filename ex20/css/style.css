@@ -131,3 +131,22 @@ body {
 .effect-wave { filter: url("#song"); }
 .effect-mask { filter: contrast(1.8) brightness(1.15); mask-image: radial-gradient(circle, var(--color-mask-solid) 58%, transparent 78%); }
 .effect-alpha { opacity: 0.4; }
+
+@media (max-width: 520px) {
+  .khung-anh img {
+    width: 180px;
+    height: 180px;
+  }
+
+  .filter-btn {
+    padding: 7px 12px;
+    font-size: 0.86rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .khung-anh img,
+  .filter-btn {
+    transition: none;
+  }
+}
