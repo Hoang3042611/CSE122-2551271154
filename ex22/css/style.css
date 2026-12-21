@@ -120,3 +120,23 @@ body.toi .nut-gat {
   font-size: 0.88rem;
   color: var(--chu-phu);
 }
+
+@media (max-width: 480px) {
+  .thanh-dau h1 {
+    font-size: 1.3rem;
+  }
+
+  .the-thong-tin {
+    padding: 14px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .cong-gat,
+  .nut-gat,
+  .the-thong-tin,
+  .the-thong-tin h2 {
+    transition: none;
+  }
+}
