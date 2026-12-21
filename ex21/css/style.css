@@ -1,0 +1,164 @@
+:root {
+  --color-page-bg: #f8fafc;
+  --color-red: #c62828;
+  --color-red-dark: #8e0000;
+  --color-menu-divider: rgba(255, 255, 255, 0.18);
+  --color-menu-hover: rgba(255, 255, 255, 0.14);
+  --color-submenu-bg: #ffe082;
+  --color-white: #ffffff;
+  --color-text: #111827;
+  --color-card-border: #e0e0e0;
+  --color-focus-ring: #ffe082;
+  --font-sans: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  color: var(--color-text);
+  background-color: var(--color-page-bg);
+}
+
+.portal-layout {
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  background-color: var(--color-white);
+}
+
+.vung-banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 22px;
+  color: var(--color-white);
+  background-color: var(--color-red);
+  background-image: linear-gradient(90deg, rgba(198, 40, 40, 0.92), rgba(198, 40, 40, 0.78)), url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.vung-banner img {
+  width: 48px;
+  height: 48px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.vung-banner h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.vung-menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--color-red), var(--color-red-dark));
+}
+
+.vung-menu ul {
+  list-style: none;
+}
+
+.vung-menu li {
+  border-bottom: 1px solid var(--color-menu-divider);
+}
+
+.vung-menu a {
+  display: block;
+  padding: 13px 16px;
+  font-size: 0.93rem;
+  color: var(--color-white);
+  text-decoration: none;
+  transition: background-color 0.18s ease;
+}
+
+.vung-menu a:hover,
+.vung-menu a[aria-current="page"] {
+  background-color: var(--color-menu-hover);
+}
+
+.vung-chinh {
+  grid-area: main;
+  padding: 22px 26px;
+}
+
+.vung-chinh h2 {
+  margin-bottom: 14px;
+  font-size: 1.35rem;
+  color: var(--color-red);
+}
+
+.hop-menu-con {
+  margin-bottom: 18px;
+  padding: 11px 18px;
+  background-color: var(--color-submenu-bg);
+  border-radius: 8px;
+}
+
+.hop-menu-con ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-left: 18px;
+}
+
+.hop-menu-con a {
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.hop-menu-con a:hover {
+  text-decoration: underline;
+}
+
+.hop-noi-dung {
+  padding: 22px 24px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-card-border);
+  border-radius: 8px;
+}
+
+.mau-de-bai {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.vung-quang-cao {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 12px;
+  border-left: 1px solid var(--color-card-border);
+}
+
+.vung-quang-cao img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.vung-menu a:focus-visible,
+.hop-menu-con a:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: -2px;
+}
