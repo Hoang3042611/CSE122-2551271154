@@ -162,3 +162,57 @@ body {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: -2px;
 }
+
+@media (max-width: 768px) {
+  .portal-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .vung-quang-cao {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-left: none;
+    border-top: 1px solid var(--color-card-border);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .portal-layout,
+  .hop-noi-dung {
+    background-color: #1e293b;
+  }
+
+  body,
+  .hop-menu-con a {
+    color: #e2e8f0;
+  }
+
+  .vung-chinh h2 {
+    color: #fca5a5;
+  }
+
+  .hop-menu-con {
+    background-color: #92400e;
+  }
+
+  .hop-noi-dung,
+  .vung-quang-cao {
+    border-color: #334155;
+  }
+
+  body {
+    background-color: #0f172a;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vung-menu a {
+    transition: none;
+  }
+}
