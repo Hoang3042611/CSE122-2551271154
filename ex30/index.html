@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Theo dõi tình hình nộp bài, điểm trung bình và tiến độ từng chương.">
+  <title>Bảng điều khiển | Bài 30</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-body-tertiary">
+
+<div class="layout">
+  <aside class="bg-dark text-white">
+    <h2 class="fs-6 fw-bold border-bottom border-secondary p-3">CSE.TLU Admin</h2>
+    <nav class="nav nav-pills flex-column p-2" aria-label="Điều hướng">
+      <a class="nav-link active" aria-current="location" href="#dashboard">Bảng điều khiển</a>
+      <a class="nav-link" href="#chapters">Bài tập</a>
+      <a class="nav-link" href="#sinh-vien">Sinh viên</a>
+      <a class="nav-link" href="#diem">Điểm số</a>
+    </nav>
+  </aside>
+  <main tabindex="-1" class="p-3 p-lg-4" id="dashboard">
+    <header class="d-flex flex-wrap align-items-center gap-2 mb-4">
+      <h1 class="h4 mb-0 me-auto">Bảng điều khiển</h1>
+      <span class="badge text-bg-warning">3 bài mới</span>
+      <button type="button" class="btn btn-sm btn-primary" id="export" aria-describedby="export-status">Xuất báo cáo</button>
+    </header>
+    <p role="status" class="visually-hidden" id="export-status"></p>
+    <section class="row g-3" aria-label="Thống kê">
+      <div class="col-6 col-md-3">
+        <article id="sinh-vien" class="card h-100 shadow-sm border-0 card-body">
+          <h2 class="small text-body-secondary">Sinh viên <span class="small">/ 160</span></h2>
+          <strong class="fs-3 mb-2">128</strong>
+          <div class="progress mt-auto" role="progressbar" aria-label="Sinh viên" aria-valuenow="128" aria-valuemin="0" aria-valuemax="160" title="128/160" aria-valuetext="128 trên 160 chỗ">
+            <div class="progress-bar bg-primary"></div>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-3">
+        <article id="da-nop" class="card h-100 shadow-sm border-0 card-body">
+          <h2 class="small text-body-secondary">Đã nộp</h2>
+          <strong class="fs-3 mb-2">96</strong>
+          <div class="progress mt-auto" role="progressbar" aria-label="Đã nộp" aria-valuenow="96" aria-valuemin="0" aria-valuemax="128" title="96/128">
+            <div class="progress-bar bg-success"></div>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-3">
+        <article id="chua-nop" class="card h-100 shadow-sm border-0 card-body">
+          <h2 class="small text-body-secondary">Chưa nộp</h2>
+          <strong class="fs-3 mb-2">32</strong>
+          <div class="progress mt-auto" role="progressbar" aria-label="Chưa nộp" aria-valuenow="32" aria-valuemin="0" aria-valuemax="128" title="32/128">
+            <div class="progress-bar bg-danger"></div>
+          </div>
+        </article>
+      </div>
+      <div class="col-6 col-md-3">
+        <article id="diem" class="card h-100 shadow-sm border-0 card-body">
+          <h2 class="small text-body-secondary">Điểm TB</h2>
+          <strong class="fs-3 mb-2">7.8</strong>
+          <div class="progress mt-auto" role="progressbar" aria-label="Điểm TB" aria-valuenow="7.8" aria-valuemin="0" aria-valuemax="10" title="7.8/10">
+            <div class="progress-bar bg-warning"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="card shadow-sm border-0 mt-4" id="chapters">
+      <h2 class="fs-6 fw-bold p-3 mb-0">Tiến độ theo chương</h2>
+      <ul class="list-group list-group-flush">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Chương 1 — HTML5<span class="badge text-bg-success">100%</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Chương 2 — JavaScript<span class="badge text-bg-info">82%</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Chương 3 — CSS3<span class="badge text-bg-info">74%</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Chương 4 — Bootstrap 5<span class="badge text-bg-secondary">45%</span>
+        </li>
+      </ul>
+    </section>
+</main>
+</div>
+</body>
+</html>
