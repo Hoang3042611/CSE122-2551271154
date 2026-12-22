@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trình chiếu ba danh thắng và xem thông tin tour theo thẻ.">
+  <title>Khám phá điểm đến | Bài 28</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-body-tertiary">
+
+<main tabindex="-1" class="container py-5">
+  <h1 class="text-center text-primary mb-4">Khám phá điểm đến</h1>
+  <section id="scenes" class="carousel slide rounded-3 shadow-sm overflow-hidden" aria-roledescription="trình chiếu" aria-label="Ảnh điểm đến">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#scenes" data-bs-slide-to="0" aria-label="Vịnh Hạ Long" class="active" aria-current="true"></button>
+      <button type="button" data-bs-target="#scenes" data-bs-slide-to="1" aria-label="Thác Bản Giốc"  ></button>
+      <button type="button" data-bs-target="#scenes" data-bs-slide-to="2" aria-label="Động Phong Nha"  ></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/1-vinh-ha-long.jpg" width="1280" height="855" fetchpriority="high" alt="Vịnh Hạ Long" class="d-block w-100" decoding="async">
+        <div class="carousel-caption"><h2 class="h4">Vịnh Hạ Long</h2><p>Di sản thiên nhiên thế giới</p></div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/3-thac-ban-gioc.jpg" width="1280" height="960" loading="eager" alt="Thác Bản Giốc" class="d-block w-100" decoding="async">
+        <div class="carousel-caption"><h2 class="h4">Thác Bản Giốc</h2><p>Dòng thác giữa núi rừng Cao Bằng</p></div>
+      </div>
+      <div class="carousel-item">
+        <img src="images/6-phong-nha.jpg" width="1280" height="763" loading="eager" alt="Động Phong Nha" class="d-block w-100" decoding="async">
+        <div class="carousel-caption"><h2 class="h4">Động Phong Nha</h2><p>Theo dòng sông Son khám phá hang động</p></div>
+      </div>
+    </div>
+    <button type="button" class="carousel-control-prev" data-bs-target="#scenes" data-bs-slide="prev" aria-label="Ảnh trước">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="carousel-control-next" data-bs-target="#scenes" data-bs-slide="next" aria-label="Ảnh sau">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </section>
+  <div class="text-end my-2"><button type="button" class="btn btn-sm btn-outline-secondary" id="pause" aria-controls="scenes">Tạm dừng</button></div>
+  <div class="nav nav-pills justify-content-center mb-3" role="tablist" aria-label="Thông tin tour">
+    <button type="button" class="nav-link active" id="intro-tab" data-bs-target="#intro" data-bs-toggle="pill" role="tab" aria-controls="intro" aria-selected="true">Giới thiệu</button>
+    <button type="button" class="nav-link" id="plan-tab" data-bs-target="#plan" data-bs-toggle="pill" role="tab" aria-controls="plan" aria-selected="false">Lịch trình</button>
+    <button type="button" class="nav-link" id="cost-tab" data-bs-target="#cost" data-bs-toggle="pill" role="tab" aria-controls="cost" aria-selected="false">Chi phí</button>
+  </div>
+  <div class="tab-content border bg-body rounded-3 p-4">
+    <section class="tab-pane fade show active" id="intro" role="tabpanel" aria-labelledby="intro-tab" tabindex="0">Khám phá ba điểm đến nổi bật của Việt Nam. Chọn hành trình riêng cho từng điểm.</section>
+    <section class="tab-pane fade" id="plan" role="tabpanel" aria-labelledby="plan-tab" tabindex="0">Ngày 1 đến điểm hẹn và nhận phòng. Ngày 2 tham quan cùng hướng dẫn viên. Ngày 3 tự do khám phá và trở về.</section>
+    <section class="tab-pane fade" id="cost" role="tabpanel" aria-labelledby="cost-tab" tabindex="0">Từ 2.500.000 đồng/người cho 3 ngày 2 đêm tại một điểm đến, chưa gồm vé máy bay.</section>
+  </div>
+</main>
+</body>
+</html>
