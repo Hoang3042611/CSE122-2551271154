@@ -21,6 +21,7 @@
     "ex19": "npx --yes serve ex19 -l 3019",
     "ex20": "npx --yes serve ex20 -l 3020",
     "ex21": "npx --yes serve ex21 -l 3021",
-    "ex22": "npx --yes serve ex22 -l 3022"
+    "ex22": "npx --yes serve ex22 -l 3022",
+    "ex23": "npx --yes serve ex23 -l 3023"
   }
 }
