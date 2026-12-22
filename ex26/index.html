@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Biểu mẫu đăng ký câu lạc bộ với kiểm tra dữ liệu ngay trên trình duyệt.">
+  <title>Đăng ký tham gia CLB Lập trình Web | Bài 26</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-light">
+
+<main class="container py-5">
+  <article class="card shadow-sm mx-auto">
+    <h1 class="card-header text-center bg-success text-white h4 py-3">Đăng ký tham gia CLB Lập trình Web</h1>
+    <form class="card-body p-4" id="signup" method="post">
+      <div class="row g-3">
+      <div class="col-md-6">
+        <label for="name" class="form-label">Họ và tên</label>
+        <input class="form-control" id="name" name="name" type="text" placeholder="Nguyễn Văn A" autocomplete="name" pattern=".*\S.*" required>
+      </div>
+      <div class="col-md-6">
+        <label for="student" class="form-label">Mã sinh viên</label>
+        <input class="form-control" id="student" name="student" type="text" placeholder="22xxxxxx" autocomplete="off" pattern="[0-9]{8,10}" title="Nhập từ 8 đến 10 chữ số" required>
+      </div>
+      <div class="col-md-6">
+        <label for="email" class="form-label">Email</label>
+        <input class="form-control" id="email" name="email" type="email" placeholder="sv@tlu.edu.vn" autocomplete="email"  required>
+      </div>
+      <div class="col-md-6">
+        <label for="phone" class="form-label">Số điện thoại</label>
+        <input class="form-control" id="phone" name="phone" type="tel" placeholder="09xxxxxxxx" autocomplete="tel" pattern="0[0-9]{9}" title="Nhập 10 chữ số bắt đầu bằng 0" required>
+      </div>
+        <fieldset class="col-12">
+          <legend class="fs-6">Trình độ</legend>
+          <div class="form-check form-check-inline">
+            <input type="radio" id="level0" class="form-check-input" name="level" value="Cơ bản" required checked>
+            <label for="level0" class="form-check-label">Cơ bản</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input type="radio" id="level1" class="form-check-input" name="level" value="Khá" required >
+            <label for="level1" class="form-check-label">Khá</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input type="radio" id="level2" class="form-check-input" name="level" value="Tốt" required >
+            <label for="level2" class="form-check-label">Tốt</label>
+          </div>
+        </fieldset>
+        <div class="col-12">
+          <label for="group" class="form-label">Chọn lớp</label>
+          <select class="form-select" name="group" id="group" required>
+            <option value="">Chọn lớp của bạn</option>
+            <option>67CNTT1</option><option>67CNTT2</option><option>67KTPM1</option><option>67ANM1</option>
+          </select>
+        </div>
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" id="agree" type="checkbox" required>
+            <label for="agree" class="form-check-label">Tôi cam kết tự làm bài và quay video OBS</label>
+          </div>
+        </div>
+        <div class="col-12 d-grid gap-2 d-sm-flex justify-content-sm-end">
+          <button class="btn btn-outline-secondary" type="reset">Nhập lại</button>
+          <button class="btn btn-success px-4" type="submit">Đăng ký</button>
+        </div>
+      </div>
+      <p id="result" role="status" class="text-success mb-0"></p>
+    </form>
+  </article>
+</main>
+</body>
+</html>
