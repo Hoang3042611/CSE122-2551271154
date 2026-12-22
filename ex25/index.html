@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Khám phá Hạ Long, Bản Giốc và Fansipan với CSE.TLU Travel.">
+  <title>Khám phá Việt Nam | Bài 25</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-md bg-primary navbar-dark" aria-label="Menu chính">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#home">CSE.TLU Travel</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link active" href="#home">Trang chủ</a>
+        <a class="nav-link" href="#places">Điểm đến</a>
+        <a class="nav-link" href="#tour">Tour</a>
+        <a class="nav-link" href="#contact">Liên hệ</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<main class="container py-5" id="home">
+  <header class="rounded-3 bg-white shadow-sm text-center py-5 px-3 mb-4">
+    <h1 class="display-5 fw-bold text-primary">Khám phá Việt Nam</h1>
+    <p class="lead">Hành trình qua những kỳ quan thiên nhiên đẹp nhất đất nước.</p>
+    <a class="btn btn-primary btn-lg mt-2" id="tour" href="#places">Đặt tour ngay</a>
+  </header>
+  <section class="row g-4" id="places" aria-label="Điểm đến">
+    <article class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img class="card-img-top" src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" decoding="async">
+        <div class="card-body d-flex flex-column">
+          <h2 class="h5 card-title">Vịnh Hạ Long</h2>
+          <p>Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới.</p>
+          <button type="button" class="btn btn-outline-primary align-self-start mt-auto"
+            data-bs-toggle="modal" data-bs-target="#detail" data-info="Đi thuyền qua các đảo đá và tham quan hang Sửng Sốt." data-place="Vịnh Hạ Long">Xem thêm</button>
+        </div>
+      </div>
+    </article>
+    <article class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img class="card-img-top" src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc" decoding="async">
+        <div class="card-body d-flex flex-column">
+          <h2 class="h5 card-title">Thác Bản Giốc</h2>
+          <p>Thác nước hùng vĩ nằm ở Cao Bằng.</p>
+          <button type="button" class="btn btn-outline-primary align-self-start mt-auto"
+            data-bs-toggle="modal" data-bs-target="#detail" data-info="Đi bè tre ngắm thác và khám phá động Ngườm Ngao." data-place="Thác Bản Giốc">Xem thêm</button>
+        </div>
+      </div>
+    </article>
+    <article class="col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img class="card-img-top" src="images/4-fansipan.jpg" alt="Fansipan" decoding="async">
+        <div class="card-body d-flex flex-column">
+          <h2 class="h5 card-title">Fansipan</h2>
+          <p>“Nóc nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai.</p>
+          <button type="button" class="btn btn-outline-primary align-self-start mt-auto"
+            data-bs-toggle="modal" data-bs-target="#detail" data-info="Ngắm dãy Hoàng Liên Sơn từ cáp treo và đi bộ lên đỉnh." data-place="Fansipan">Xem thêm</button>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer id="contact" class="bg-dark text-white text-center py-3">
+  © CSE.TLU Travel · <a class="link-light" href="tel:0868600513">0868600513</a>
+</footer>
+<div class="modal fade" id="detail" tabindex="-1" aria-labelledby="place" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="place" class="modal-title h5">Thông tin tour</h2>
+        <button class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+      </div>
+      <div class="modal-body" id="info" aria-live="polite"></div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+        <button class="btn btn-primary" id="book">Đặt ngay</button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
