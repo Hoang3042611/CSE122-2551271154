@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xem chi tiết ba danh thắng và tra cứu kinh nghiệm, chi phí du lịch.">
+  <title>Danh lam thắng cảnh | Bài 27</title>
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body class="bg-body-tertiary">
+
+<main tabindex="-1" class="container py-5">
+  <h1 class="text-center text-danger h2 mb-4">Danh lam thắng cảnh</h1>
+  <section class="row g-4" aria-label="Danh thắng">
+    <article class="col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img class="card-img-top" src="images/2-son-doong.jpg" width="768" height="1024" fetchpriority="high" alt="Hang Sơn Đoòng" decoding="async">
+        <div class="card-body d-flex flex-column">
+          <h2 class="h5 card-title">Hang Sơn Đoòng</h2>
+          <p>Hang động tự nhiên lớn nhất thế giới.</p>
+          <button type="button" class="btn btn-danger mt-auto"
+            data-bs-toggle="modal" data-bs-target="#detail" data-info="Hành trình thám hiểm cần đăng ký trước với đơn vị được cấp phép và kiểm tra thể lực." data-place="Hang Sơn Đoòng" aria-label="Chi tiết – Hang Sơn Đoòng" aria-haspopup="dialog">Chi tiết</button>
+        </div>
+      </div>
+    </article>
+    <article class="col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img class="card-img-top" src="images/5-mekong.jpg" width="1280" height="853" loading="lazy" alt="ĐBSCL" decoding="async">
+        <div class="card-body d-flex flex-column">
+          <h2 class="h5 card-title">ĐBSCL</h2>
+          <p>Miệt vườn sông nước trù phú.</p>
+          <button type="button" class="btn btn-danger mt-auto"
+            data-bs-toggle="modal" data-bs-target="#detail" data-info="Khởi hành sớm tại Cần Thơ để thăm chợ nổi Cái Răng và các vườn cây ven sông." data-place="ĐBSCL" aria-label="Chi tiết – ĐBSCL" aria-haspopup="dialog">Chi tiết</button>
+        </div>
+      </div>
+    </article>
+    <article class="col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img class="card-img-top" src="images/6-phong-nha.jpg" width="1280" height="763" loading="lazy" alt="Động Phong Nha" decoding="async">
+        <div class="card-body d-flex flex-column">
+          <h2 class="h5 card-title">Động Phong Nha</h2>
+          <p>Hệ thống hang động kỳ vĩ.</p>
+          <button type="button" class="btn btn-danger mt-auto"
+            data-bs-toggle="modal" data-bs-target="#detail" data-info="Theo thuyền trên sông Son vào hang, ngắm thạch nhũ và bãi cát ngầm." data-place="Động Phong Nha" aria-label="Chi tiết – Động Phong Nha" aria-haspopup="dialog">Chi tiết</button>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="accordion mt-4" id="tips">
+    <h2 class="visually-hidden">Thông tin du lịch</h2>
+    <div class="accordion-item">
+      <h3 class="accordion-header">
+        <button type="button" class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq0" aria-controls="faq0" aria-expanded="true">Kinh nghiệm du lịch</button>
+      </h3>
+      <div id="faq0" class="accordion-collapse collapse show" data-bs-parent="#tips">
+        <div class="accordion-body">Chuẩn bị giấy tờ, đặt tour sớm, mang theo thuốc chống côn trùng.</div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h3 class="accordion-header">
+        <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq1" aria-controls="faq1" aria-expanded="false">Chi phí dự kiến</button>
+      </h3>
+      <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#tips">
+        <div class="accordion-body">Dự trù 500.000–900.000 đồng mỗi ngày cho ăn ở, chưa gồm di chuyển và tour thám hiểm.</div>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="modal fade" id="detail" tabindex="-1" aria-labelledby="place" aria-describedby="info" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="place" class="modal-title h5">Thông tin tour</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+      </div>
+      <div class="modal-body" id="info" aria-live="polite"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+        <button type="button" class="btn btn-primary" id="book">Đặt ngay</button>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
