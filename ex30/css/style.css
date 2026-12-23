@@ -31,3 +31,15 @@
 #diem .progress-bar {
   width: 78%;
 }
+
+@media (max-width: 991px) {
+  .layout {
+    display: block;
+  }
+  aside .nav.flex-column {
+    flex-direction: row !important;
+  }
+  .nav-link {
+    padding: 0.5rem 0.65rem;
+  }
+}
