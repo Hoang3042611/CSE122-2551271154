@@ -29,3 +29,9 @@ footer {
   text-decoration: underline;
   text-underline-offset: 0.35em;
 }
+
+@media (max-width: 767px) {
+  main.container {
+    max-width: 34rem;
+  }
+}
