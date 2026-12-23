@@ -26,3 +26,12 @@
   background-color: #142433bf;
   border-radius: 50%;
 }
+
+@media (max-width: 440px) {
+  .carousel-item img {
+    height: 260px;
+  }
+  .nav-link {
+    padding-inline: 0.6rem;
+  }
+}
