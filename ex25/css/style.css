@@ -1,0 +1,31 @@
+.card-img-top {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+#places {
+  scroll-margin-top: 1rem;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+footer {
+  margin-top: auto;
+}
+
+
+.card-img-top {
+  width: 100%;
+}
+
+.card-img-top {
+  height: auto;
+}
+.navbar-dark .nav-link {
+  color: #fff;
+}
+.navbar .nav-link.active {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
