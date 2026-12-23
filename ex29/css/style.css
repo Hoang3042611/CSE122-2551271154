@@ -1,0 +1,15 @@
+.table {
+  min-width: 630px;
+  --bs-table-striped-bg: #f8f9fa;
+}
+.table th,
+.table td {
+  padding: 0.8rem 0.65rem;
+}
+tbody th {
+  font-weight: 400;
+}
+
+[data-bs-theme='dark'] .table {
+  --bs-table-striped-bg: #303842;
+}
