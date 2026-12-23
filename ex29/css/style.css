@@ -13,3 +13,9 @@ tbody th {
 [data-bs-theme='dark'] .table {
   --bs-table-striped-bg: #303842;
 }
+
+@media (max-width: 480px) {
+  h1.h3 {
+    font-size: 1.2rem;
+  }
+}
