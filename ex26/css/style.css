@@ -9,3 +9,10 @@
   border-color: #198754;
   box-shadow: 0 0 0 0.2rem #19875430;
 }
+
+
+@media (max-width: 480px) {
+  .card-header {
+    font-size: 1.2rem;
+  }
+}
