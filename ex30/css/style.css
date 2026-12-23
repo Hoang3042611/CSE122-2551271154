@@ -1,0 +1,33 @@
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  background: var(--bs-secondary-bg);
+}
+.nav-link {
+  color: #ced4da;
+}
+.nav-link:hover,
+.nav-link:focus {
+  color: white;
+  background: #343a40;
+}
+.progress {
+  height: 6px;
+}
+:target.card {
+  outline: 2px solid #0d6efd;
+}
+
+#sinh-vien .progress-bar {
+  width: 80%;
+}
+#da-nop .progress-bar {
+  width: 75%;
+}
+#chua-nop .progress-bar {
+  width: 25%;
+}
+#diem .progress-bar {
+  width: 78%;
+}
