@@ -44,12 +44,17 @@ CSE122-2551271154/
 
 ---
 
-## 4. Điểm nhấn các bài thực hành Chương 2 & Chương 3
+## 4. Điểm nhấn các bài thực hành Chương 2, 3 và 4
 
 - **`ex12` – `ex15` (Chương 2)**: Ứng dụng In lịch tờ (`Date`), Đồng hồ số LED (`setInterval`), Chuyên đề 6 kỳ quan Việt Nam (`CSS Grid` & `<dialog>`), Máy tính bỏ túi 4×5 (bộ phân tích biểu thức đệ quy an toàn + bàn phím vật lý).
 - **`ex16` — Danh sách việc cần làm (To-do List)**: Quản lý mảng công việc trong JS, thêm mới qua `<form class="thanh-nhap">`, bật/tắt hoàn thành (`li.done`, `.o-kiem`, `.ten-viec`), xoá việc (`.nut-xoa`), tự động cập nhật bộ đếm `"Còn X việc chưa hoàn thành"` tại `.chan-trang` và đồng bộ `localStorage`.
 - **`ex17` — Kiểm tra biểu mẫu (Form Validation)**: Kiểm tra trực tiếp (`input` & `submit`) cho `<form class="the-dk">` gồm Họ tên (≥ 2 ký tự), Email (Regex tên miền), Mật khẩu (≥ 6 ký tự) và Xác nhận mật khẩu với phản hồi trực quan `input.ok` / `input.loi` và `.tb.ok` / `.tb.loi`.
 - **`ex18` – `ex19` (Chương 3)**: Bài báo 2 cột Bông điên điển (`.cot-bai` `2fr 1fr`, drop-cap `:first-of-type::first-letter`, `<aside>` danh sách `columns: 2`) và Trang địa danh Mũi Né (`300px 1fr`, `text-shadow` kép, khung `2px dashed #E07B00`).
+
+- **ex20–ex24 · CSS3** — Bộ lọc ảnh, Grid Areas, chuyển sáng/tối, thư viện ảnh và bảng giá.
+- **ex25–ex30 · Bootstrap** — Trang du lịch, đăng ký CLB, thẻ danh thắng, trình chiếu, bảng điểm và bảng điều khiển.
+
+Mỗi bài Bootstrap có tài nguyên cục bộ trong `vendor/`, hướng dẫn và kiểm thử riêng. Ví dụ, chạy `npm run ex25` để mở riêng bài 25 tại http://localhost:3025. Dùng `npm start` khi cần duyệt toàn bộ kho.
 
 ---
 
