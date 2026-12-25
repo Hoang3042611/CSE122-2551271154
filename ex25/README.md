@@ -32,6 +32,10 @@ Bộ thử kiểm tra bố cục ở 320, 360, 768 và 1300 px, liên kết nộ
 
 Bộ kiểm tra axe-core rà soát các quy tắc trợ năng ở 360 và 1300 px cho cả chế độ sáng và tối. Vẫn cần thử thủ công bằng bàn phím.
 
+## Ảnh giao diện
+
+![Khám phá Việt Nam](images/preview.svg)
+
 ## Tác giả
 
 Phạm Huy Hoàng · 2551271154 · 67ANM1 · CSE122
